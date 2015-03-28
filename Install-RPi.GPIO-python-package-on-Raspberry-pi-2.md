@@ -1,4 +1,3 @@
-%2^6%
 To install the latest development version from the project source code library:
 
 $ sudo apt-get install python-dev python3-dev
